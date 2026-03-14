@@ -1,10 +1,16 @@
 ## Installation
 
-Create account on HuggingFace and a token with repository accesses.
+If you add some non-public models create account on HuggingFace and a token with repository accesses and run:
+
+```bash
+pip install huggingface_hub
+hf auth login
+```
+
+Standard setup:
 
 ```bash
 sudo apt update && sudo apt install -y python3-pip python3-venv git
-hf auth login
 python3 -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
